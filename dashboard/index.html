@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Launch Radar · Protocol research</title><link rel="stylesheet" href="app.css"></head>
+<body><header><div class="shell mast"><span class="brand"><i aria-hidden="true"></i>Launch Radar</span><span id="stamp"></span></div></header>
+<main class="shell"><section id="overview">
+<div class="intro"><div><p class="eyebrow">Pre-token research</p><h1>Protocol rankings</h1><p>Explore implied launch values from a sealed DeFiLlama snapshot.</p></div>
+<div class="coverage"><strong id="total"></strong><span>ranked protocols</span></div></div>
+<section class="leaders"><h2>Highest implied values</h2><div id="leaders"></div></section>
+<div class="boardhead"><h2>Protocol directory</h2><output id="count" aria-live="polite"></output></div>
+<form id="filters"><label>Find protocol<input id="query" type="search" placeholder="Search name or slug"></label>
+<label>Sector<select id="sector"><option value="">All sectors</option></select></label>
+<label>Network<select id="chain"><option value="">All networks</option></select></label>
+<label>Coverage<select id="scope"><option value="">All protocols</option><option value="watch">Watchlist</option><option value="early">Early radar</option></select></label>
+<button type="reset">Reset</button></form>
+<div class="tablewrap"><table><thead><tr><th>Rank</th><th>Protocol</th><th>Sector</th><th>TVL · observed</th><th>7d change</th><th>Implied · estimate</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" hidden>No protocols match these filters.</p></section><section id="detail" hidden></section>
+<noscript>Enable JavaScript to explore the local snapshot.</noscript></main>
+<script src="../data.js"></script><script src="app.js"></script></body></html>
